@@ -10,12 +10,12 @@ class MahasiswaController extends Controller
     public function index()
     {
         $mahasiswa = [
-            'Nim' => '251011700278',
-            'Nama' => 'Dhika Adi Nugroho',
-            'Prodi' => 'Sistem Informasi',
-            'Kampus' => 'Universitas Pamulang',
-            'Email' => 'dhikaadinugroho12@gmail.com',
-            'Status' => 'Aktif',
+            'nim' => '251011700278',
+            'nama' => 'Dhika Adi Nugroho',
+            'prodi' => 'Sistem Informasi',
+            'kampus' => 'Universitas Pamulang',
+            'email' => 'dhikaadinugroho12@gmail.com',
+            'status' => 'Aktif',
         ];
         
         return view('mahasiswa', compact('mahasiswa'));
