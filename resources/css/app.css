@@ -1,10 +1,181 @@
-@import 'tailwindcss';
-@import 'bootstrap/dist/css/bootsrap.min.css';
+@import "bootstrap/dist/css/bootstrap.min.css";
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
+/* =========================
+   TAMPILAN ADMIN
+========================= */
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+.admin-body {
+    margin: 0;
+    background: #f5f6f8;
+    min-height: 100vh;
+}
+
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* SIDEBAR */
+
+.admin-sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    background: #20252b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 18px;
+}
+
+.admin-brand {
+    padding: 5px 10px 25px;
+    border-bottom: 1px solid #3b4148;
+}
+
+.admin-brand h4 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.admin-brand small {
+    color: #aeb5bd;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* MENU */
+
+.admin-menu {
+    margin-top: 15px;
+}
+
+.menu-heading {
+    color: #929ba5;
+    font-size: 11px;
+    font-weight: 600;
+    margin: 20px 10px 10px;
+}
+
+.admin-menu-link,
+.admin-menu-disabled {
+    display: block;
+    padding: 11px 13px;
+    margin-bottom: 5px;
+    color: #d5d9de;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.admin-menu-link:hover,
+.admin-menu-link.active {
+    background: #176b4b;
+    color: white;
+}
+
+.admin-menu-disabled {
+    color: #aeb5bd;
+}
+
+/* BAGIAN BAWAH SIDEBAR */
+
+.admin-sidebar-bottom {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #3b4148;
+}
+
+.website-link {
+    display: block;
+    padding: 10px;
+    color: #d5d9de;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.website-link:hover {
+    color: white;
+}
+
+.admin-logout {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    background: #343a40;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.admin-logout:hover {
+    background: #b02a37;
+}
+
+/* KONTEN UTAMA */
+
+.admin-main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* HEADER */
+
+.admin-topbar {
+    min-height: 70px;
+    background: white;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.admin-topbar h5 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.admin-user {
+    color: #333;
+    font-size: 14px;
+}
+
+/* ISI DASHBOARD */
+
+.admin-content {
+    padding: 25px;
+}
+
+.dashboard-card {
+    background: white;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+    padding: 20px;
+    max-width: 350px;
+}
+
+.dashboard-icon {
+    display: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .admin-sidebar {
+        width: 190px;
+        min-width: 190px;
+        padding: 20px 12px;
+    }
+
+    .admin-topbar {
+        padding: 15px;
+    }
+
+    .admin-content {
+        padding: 15px;
+    }
 }
