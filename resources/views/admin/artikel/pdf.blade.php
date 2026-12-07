@@ -76,8 +76,14 @@
                     <td class="center">{{ $index + 1 }}</td>
 
                     <td class="center">
-                        @if ($artikel->gambar && file_exists(storage_path('app/public/' . $artikel->gambar)))
-                            <img src="{{ public_path('images/artikel/' . $artikel->gambar) }}" width="100">
+                        @php
+                            $pathGambar = $artikel->gambar
+                                ? public_path('images/artikel/' . basename($artikel->gambar))
+                                : null;
+                        @endphp
+
+                        @if ($pathGambar && file_exists($pathGambar))
+                            <img src="{{ $pathGambar }}" class="gambar">
                         @else
                             Tidak ada gambar
                         @endif
